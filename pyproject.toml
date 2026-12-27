@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shortpost"
+version = "0.1.0"
+description = "Zero-dependency Python CLI for publishing short-form videos to Instagram Reels, YouTube Shorts, and X with agent-safe guardrails."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Anton Bredykhin"},
+]
+keywords = ["cli", "instagram", "youtube", "twitter", "x", "reels", "shorts", "video", "agents"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/abredykhin/shortpost"
+Repository = "https://github.com/abredykhin/shortpost"
+Issues = "https://github.com/abredykhin/shortpost/issues"
+
+[project.scripts]
+shortpost = "shortpost.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
