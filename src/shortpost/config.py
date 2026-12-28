@@ -20,6 +20,7 @@ SECRET_ENV_KEYS = frozenset(
         "META_APP_SECRET",
         "IG_ACCESS_TOKEN",
         "YOUTUBE_CLIENT_SECRET",
+        "X_OAUTH2_ACCESS_TOKEN",
         "X_API_KEY",
         "X_API_SECRET",
         "X_ACCESS_TOKEN",

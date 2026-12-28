@@ -41,7 +41,7 @@ local clip.mp4 + caption
 [2] Direct official APIs (Python 3 stdlib only)
     - Instagram Reels: Meta Graph API v22.0 + optional Cloudflare R2 temp upload & cleanup
     - YouTube Shorts:  YouTube Data API v3 8 MB resumable upload + native publishAt schedule
-    - X / Twitter:     RFC 5849 OAuth 1.0a HMAC-SHA1 + 4 MB chunked media upload + /2/tweets
+    - X / Twitter:     API v2 /2/media/upload (4 MB chunked, OAuth 2.0 or 1.0a) + /2/tweets
         |
         v
 [3] Append post ID, URL, and video SHA-256 to ~/.local/share/shortpost/published.jsonl
@@ -169,7 +169,8 @@ R2_SECRET_ACCESS_KEY=
 YOUTUBE_CLIENT_ID=
 YOUTUBE_CLIENT_SECRET=
 
-# X / Twitter (OAuth 1.0a User Context)
+# X / Twitter (API v2: OAuth 2.0 Bearer OR OAuth 1.0a User Context)
+X_OAUTH2_ACCESS_TOKEN=
 X_API_KEY=
 X_API_SECRET=
 X_ACCESS_TOKEN=
